@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "url": "https://github.com/arthor20146/backrooms/releases/download/jeu-v1.0.0/Backrooms.zip",
+  "exe": "Backrooms.exe",
+  "size": 0,
+  "sha256": "",
+  "news": [
+    {
+      "title": "Version 1.0 — Le coop est là",
+      "date": "décembre 2026",
+      "text": "Jusqu'à 4 joueurs en coop : créez un salon, partagez le code, survivez ensemble. Attrapé ? Tu deviens spectateur."
+    },
+    {
+      "title": "Nouvelle carte",
+      "date": "décembre 2026",
+      "text": "Carte de 250 m, maisons repeintes, parkings remplis de voitures abandonnées, conteneurs dans le Hall infini."
+    }
+  ]
+}
