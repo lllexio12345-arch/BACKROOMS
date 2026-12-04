@@ -1,0 +1,29 @@
+{
+  "version": "1.1.0",
+  "url": "https://github.com/lllexio12345-arch/backrooms/releases/download/v2/BACKROOMS.zip",
+  "exe": "Backrooms - LEVEL 0 v5.exe",
+  "size": 105200548,
+  "sha256": "475464577396d47f29effdf25dc1bb607273a16fcd7facd1c3cd917db9be2c38",
+  "news": [
+    {
+      "title": "Version 1.1 — Plusieurs étages",
+      "date": "décembre 2026",
+      "text": "De 2 à 5 étages selon la difficulté, de plus en plus grands : fusibles, leviers et code de porte pour sortir."
+    },
+    {
+      "title": "Des lieux à explorer",
+      "date": "décembre 2026",
+      "text": "Ruines, supermarchés abandonnés, campements d'explorateurs, chantiers, maisons condamnées… et des objets bizarres qui te transforment."
+    },
+    {
+      "title": "Version 1.0 — Le coop est là",
+      "date": "décembre 2026",
+      "text": "Jusqu'à 4 joueurs en coop : créez un salon, partagez le code, survivez ensemble. Attrapé ? Tu deviens spectateur."
+    },
+    {
+      "title": "Nouvelle carte",
+      "date": "décembre 2026",
+      "text": "Carte de 250 m, maisons repeintes, parkings remplis de voitures abandonnées, conteneurs dans le Hall infini."
+    }
+  ]
+}
