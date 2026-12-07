@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BACKROOMS — Niveau 0</title>
 <meta name="description" content="Jeu d'horreur Backrooms en coop jusqu'à 4 joueurs. Télécharge le launcher et entre dans le Niveau 0.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Londrina+Solid:wght@300;400;900&display=swap" rel="stylesheet">
 <style>
   :root {
     --wall: #c9b458;
@@ -20,8 +23,8 @@
   body {
     background: var(--bg);
     color: var(--paper);
-    font-family: "Courier New", Consolas, monospace;
-    font-weight: 700;
+    font-family: "Londrina Solid", "Arial Black", sans-serif;
+    font-weight: 400;
     line-height: 1.55;
     overflow-x: hidden;
   }
@@ -55,13 +58,14 @@
   }
   .hero { padding: 0 20px; }
   h1 {
+    font-weight: 900;
     font-size: clamp(56px, 12vw, 150px); line-height: .9; letter-spacing: 4px; color: #fbeaa0;
     text-shadow: 5px 0 0 rgba(140,20,10,.55), -2px 0 0 rgba(30,120,160,.35), 0 0 40px rgba(0,0,0,.8);
   }
   .tag { margin-top: 14px; font-size: clamp(14px, 2vw, 20px); letter-spacing: 3px; color: var(--paper); text-shadow: 0 2px 8px #000; }
   .cta { margin-top: 36px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
   .btn {
-    display: inline-block; text-decoration: none; padding: 18px 34px; font: inherit; font-size: 22px; letter-spacing: 1px;
+    display: inline-block; text-decoration: none; padding: 18px 34px; font: inherit; font-family: "Londrina Solid", sans-serif; font-size: 22px; letter-spacing: 1px;
     background: #f3cf4c; color: var(--ink); border: 0; border-radius: 3px; cursor: pointer;
     box-shadow: 0 0 0 3px rgba(0,0,0,.6), 0 10px 30px rgba(0,0,0,.6);
     transition: transform .12s, background .12s;
@@ -73,7 +77,7 @@
 
   /* --- sections --- */
   section { max-width: 1060px; margin: 0 auto; padding: 90px 24px 20px; }
-  h2 { font-size: 30px; letter-spacing: 3px; color: #f5d56a; margin-bottom: 26px; }
+  h2 { font-weight: 900; font-size: 34px; letter-spacing: 3px; color: #f5d56a; margin-bottom: 26px; }
   h2::before { content: "▌"; color: var(--red); margin-right: 8px; }
   .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
   .card {
@@ -81,29 +85,46 @@
     border-left: 3px solid #f3cf4c; padding: 20px 20px 22px; min-height: 150px;
   }
   .card h3 { font-size: 18px; color: #fbeaa0; margin-bottom: 8px; letter-spacing: 1px; }
-  .card p { font-size: 15px; color: #d9cf9f; font-weight: 400; }
+  .card p { font-size: 15px; color: #d9cf9f; font-weight: 300; }
   .steps { counter-reset: s; list-style: none; display: grid; gap: 14px; }
   .steps li { counter-increment: s; display: grid; grid-template-columns: 54px 1fr; gap: 14px; align-items: start; }
   .steps li::before {
     content: counter(s); font-size: 34px; color: var(--red); line-height: 1; text-align: right;
   }
   .steps b { color: #fbeaa0; }
-  .steps span { display: block; font-weight: 400; color: #d9cf9f; font-size: 15px; }
+  .steps span { display: block; font-weight: 300; color: #d9cf9f; font-size: 15px; }
   .news { display: grid; gap: 14px; }
   .news article { padding: 16px 20px; background: rgba(0,0,0,.35); border-left: 3px solid var(--red); }
   .news h3 { color: #fbeaa0; font-size: 18px; }
   .news time { color: var(--dim); font-size: 13px; }
-  .news p { font-weight: 400; color: #d9cf9f; font-size: 15px; margin-top: 6px; }
+  .news p { font-weight: 300; color: #d9cf9f; font-size: 15px; margin-top: 6px; }
   .note {
     margin-top: 20px; padding: 14px 18px; background: rgba(224,56,42,.10); border: 1px dashed rgba(224,56,42,.6);
-    font-weight: 400; font-size: 14px; color: #e8d9b0;
+    font-weight: 300; font-size: 14px; color: #e8d9b0;
   }
-  .keys { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; font-weight: 400; color: #d9cf9f; }
+  .keys { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 15px; font-weight: 300; color: #d9cf9f; }
   kbd {
-    font: inherit; font-weight: 700; color: var(--ink); background: #e9dca6; padding: 1px 8px; border-radius: 3px;
+    font: inherit; font-family: "Londrina Solid", sans-serif; font-weight: 700; color: var(--ink); background: #e9dca6; padding: 1px 8px; border-radius: 3px;
     box-shadow: 0 2px 0 #8d8256;
   }
-  footer { margin-top: 90px; padding: 34px 24px 60px; text-align: center; color: var(--dim); font-size: 13px; font-weight: 400; border-top: 1px solid rgba(201,180,88,.15); }
+  /* --- galerie --- */
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+  .gallery figure { position: relative; overflow: hidden; border: 2px solid rgba(201,180,88,.25); cursor: zoom-in; background: #000; }
+  .gallery img { width: 100%; display: block; aspect-ratio: 16/9; object-fit: cover; filter: sepia(.25) contrast(1.05); transition: transform .4s, filter .4s; }
+  .gallery figure:hover img { transform: scale(1.04); filter: none; }
+  .gallery figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 18px 12px 8px; font-size: 17px; letter-spacing: 1px;
+    background: linear-gradient(transparent, rgba(0,0,0,.85)); color: #fbeaa0; }
+  .lightbox { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.92); display: none; place-items: center; cursor: zoom-out; }
+  .lightbox.on { display: grid; }
+  .lightbox img { max-width: 94vw; max-height: 88vh; border: 2px solid #c9b458; }
+  /* --- succès --- */
+  .ach { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
+  .ach div { padding: 10px 14px; border-left: 4px solid #f5d56a; background: rgba(201,180,88,.07); }
+  .ach b { display: block; color: #fbeaa0; font-size: 18px; font-weight: 400; letter-spacing: .5px; }
+  .ach span { color: #d9cf9f; font-size: 15px; font-weight: 300; }
+  .ach .hid { border-left-color: #6f6226; }
+  .ach .hid b { color: #a89c6c; }
+  footer { margin-top: 90px; padding: 34px 24px 60px; text-align: center; color: var(--dim); font-size: 13px; font-weight: 300; border-top: 1px solid rgba(201,180,88,.15); }
   footer a { color: #f5d56a; }
   @media (prefers-reduced-motion: reduce) { .hall::after, .osd .dot { animation: none; } }
 </style>
@@ -156,10 +177,10 @@
     <h1>BACKROOMS</h1>
     <p class="tag">NIVEAU 0 · HORREUR · COOP JUSQU'À 4 JOUEURS</p>
     <div class="cta">
-      <a class="btn" id="dl" href="https://github.com/lllexio12345-arch/backrooms/releases/latest/download/BackroomsLauncher.zip">⬇ TÉLÉCHARGER LE LAUNCHER</a>
+      <a class="btn" id="dl" href="https://github.com/lllexio12345-arch/backrooms/releases/latest/download/BackroomsLauncher.zip">TÉLÉCHARGER LE LAUNCHER</a>
       <a class="btn ghost" href="#jouer">COMMENT JOUER</a>
     </div>
-    <p class="small">Windows 10 / 11 · gratuit · <span id="ver">version 1.0.0</span></p>
+    <p class="small">Windows 10 / 11 · gratuit · <span id="ver">version 1.2.0</span></p>
   </div>
 </header>
 
@@ -169,9 +190,24 @@
     <div class="card"><h3>Perdu dans le jaune</h3><p>Moquette humide, néons qui grésillent, couloirs qui ne finissent jamais. La carte change à chaque partie.</p></div>
     <div class="card"><h3>Des entités qui chassent</h3><p>Elles t'entendent courir, te voient avec ta lampe et te poursuivent longtemps. Plus tu traînes, plus elles sont rapides.</p></div>
     <div class="card"><h3>Coop à 4</h3><p>Crée un salon, donne le code à tes amis. Les fusibles sont communs à l'équipe. Attrapé ? Tu deviens spectateur.</p></div>
-    <div class="card"><h3>Six zones</h3><p>Salles jaunes, Hall infini, couloirs écrasants, quartier résidentiel, bureaux abandonnés, parking. Et un Niveau 1.</p></div>
+    <div class="card"><h3>Six zones, plein de lieux</h3><p>Salles jaunes, Hall infini, couloirs écrasants, quartier résidentiel, bureaux, parking. Avec des ruines, des supermarchés abandonnés, des campements d'anciens explorateurs…</p></div>
     <div class="card"><h3>Se cacher, ruser</h3><p>Casiers, lits, bureaux. Lance une canette pour les attirer ailleurs. L'eau d'amande te rend silencieux.</p></div>
-    <div class="card"><h3>15 secrets</h3><p>Un nounours géant, une toute petite porte, un anniversaire que personne n'a fêté… À toi de tout trouver.</p></div>
+    <div class="card"><h3>19 secrets, 23 succès</h3><p>Un nounours géant, une toute petite porte, un masque qui te transforme en entité, un ballon qui t'envoie au plafond… À toi de tout trouver.</p></div>
+    <div class="card"><h3>Un tutoriel</h3><p>Ta première partie commence par un tutoriel guidé : regarder, courir, se cacher, lancer une canette. Ensuite, les entités se réveillent.</p></div>
+    <div class="card"><h3>Des frayeurs</h3><p>Des silhouettes qui traversent le couloir, des regards dans le noir, des coupures de courant. Elles ne te tuent pas… celles-là.</p></div>
+    <div class="card"><h3>Ta mission</h3><p>Trouve les 4 fusibles, installe-les dans le tableau électrique, puis trouve la vraie porte. Les panneaux SORTIE sont des pièges.</p></div>
+  </div>
+</section>
+
+<section id="galerie">
+  <h2>GALERIE</h2>
+  <div class="gallery">
+    <figure><img src="img/entite.jpg" alt="Il t'a vu." loading="lazy"><figcaption>Il t'a vu.</figcaption></figure>
+    <figure><img src="img/entite2.jpg" alt="Ne cours pas. Ils entendent." loading="lazy"><figcaption>Ne cours pas. Ils entendent.</figcaption></figure>
+    <figure><img src="img/ruines.jpg" alt="Les ruines du Hall infini" loading="lazy"><figcaption>Les ruines du Hall infini</figcaption></figure>
+    <figure><img src="img/supermarche.jpg" alt="Le supermarché abandonné" loading="lazy"><figcaption>Le supermarché abandonné</figcaption></figure>
+    <figure><img src="img/campement.jpg" alt="Un campement… vide" loading="lazy"><figcaption>Un campement… vide</figcaption></figure>
+    <figure><img src="img/quartier.jpg" alt="Le quartier résidentiel" loading="lazy"><figcaption>Le quartier résidentiel</figcaption></figure>
   </div>
 </section>
 
@@ -207,6 +243,35 @@
   </div>
 </section>
 
+<section id="succes">
+  <h2>SUCCÈS (23)</h2>
+  <div class="ach">
+    <div><b>Bon élève</b><span>Termine le tutoriel.</span></div>
+    <div><b>Mauvaise chute</b><span>Commence ta première partie.</span></div>
+    <div><b>Ça brille</b><span>Ramasse ton premier fusible.</span></div>
+    <div><b>Que la lumière soit</b><span>Rétablis le courant.</span></div>
+    <div><b>Sortie de secours</b><span>Sors des Backrooms.</span></div>
+    <div><b>Ça devient sérieux</b><span>Sors en difficulté NORMAL (ou plus).</span></div>
+    <div><b>Sueurs froides</b><span>Sors en difficulté DIFFICILE (ou plus).</span></div>
+    <div><b>Insomniaque</b><span>Sors en difficulté CAUCHEMAR.</span></div>
+    <div><b>Pressé de rentrer</b><span>Sors en moins de 12 minutes.</span></div>
+    <div><b>Fantôme</b><span>Sors sans jamais avoir été repéré.</span></div>
+    <div><b>Pas vu, pas pris</b><span>Cache-toi avec une entité à moins de 10 m.</span></div>
+    <div><b>Recycleur</b><span>Lance 15 canettes (au total).</span></div>
+    <div><b>Première fois</b><span>Fais-toi attraper.</span></div>
+    <div><b>Habitué du Niveau 0</b><span>Fais-toi attraper 10 fois (au total).</span></div>
+    <div><b>Peur du noir ?</b><span>Survis à 15 coupures de courant (au total).</span></div>
+    <div><b>Curieux</b><span>Trouve un secret.</span></div>
+    <div><b>Archiviste</b><span>Trouve tous les secrets (sur plusieurs parties).</span></div>
+    <div><b>Touriste</b><span>Visite un campement, des ruines et un supermarché.</span></div>
+    <div class="hid"><b>???</b><span>Succès caché.</span></div>
+    <div class="hid"><b>???</b><span>Succès caché.</span></div>
+    <div><b>Pas tout seul</b><span>Joue une partie en coop.</span></div>
+    <div><b>Esprit d'équipe</b><span>Sors des Backrooms en coop.</span></div>
+    <div><b>Cartographe</b><span>Explore 80 % de la carte en une partie.</span></div>
+  </div>
+</section>
+
 <section id="news">
   <h2>NOUVEAUTÉS</h2>
   <div class="news" id="newslist"><article><p>Chargement…</p></article></div>
@@ -215,6 +280,7 @@
 <footer>
   BACKROOMS — jeu indépendant fait avec Godot.<br>
   Modèles 3D : <a href="https://kenney.nl">Kenney</a>, <a href="https://quaternius.com">Quaternius</a>, <a href="https://polyhaven.com">Poly Haven</a> (CC0) · « Blind Stalker » par <a href="https://vinish.dev/free-3d-models/">vinish.dev</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).<br>
+  Police : <a href="https://fonts.google.com/specimen/Londrina+Solid">Londrina Solid</a> (OFL).<br>
   Les Backrooms sont une légende d'Internet collaborative ; ce jeu n'est affilié à aucune œuvre officielle.
 </footer>
 
@@ -242,6 +308,11 @@
   }).catch(() => {
     document.getElementById("newslist").innerHTML = "<article><p>Rien de nouveau dans les couloirs.</p></article>";
   });
+  // galerie : clic = plein écran
+  const lb = document.createElement("div"); lb.className = "lightbox";
+  const lbi = document.createElement("img"); lb.append(lbi); document.body.append(lb);
+  document.querySelectorAll(".gallery img").forEach(im => im.addEventListener("click", () => { lbi.src = im.src; lb.classList.add("on"); }));
+  lb.addEventListener("click", () => lb.classList.remove("on"));
 </script>
 </body>
 </html>
