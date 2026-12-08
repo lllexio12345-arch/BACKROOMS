@@ -117,6 +117,16 @@
   .lightbox { position: fixed; inset: 0; z-index: 60; background: rgba(0,0,0,.92); display: none; place-items: center; cursor: zoom-out; }
   .lightbox.on { display: grid; }
   .lightbox img { max-width: 94vw; max-height: 88vh; border: 2px solid #c9b458; }
+  /* --- coop --- */
+  .coopflow { display: flex; align-items: stretch; gap: 10px; margin-bottom: 22px; flex-wrap: wrap; }
+  .cstep { flex: 1 1 220px; padding: 18px; background: rgba(201,180,88,.08); border-top: 4px solid #f5d56a; text-align: center; }
+  .cstep svg { width: 64px; height: 64px; fill: none; stroke: #f5d56a; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; margin-bottom: 8px; }
+  .cstep b { display: block; font-size: 20px; color: #fbeaa0; font-weight: 400; margin-bottom: 6px; }
+  .cstep span { color: #d9cf9f; font-weight: 300; }
+  .cstep em { color: #fbeaa0; font-style: normal; }
+  .arrow { align-self: center; font-size: 48px; color: #6f6226; }
+  @media (max-width: 760px) { .arrow { display: none; } }
+  .coopgrid { margin-bottom: 18px; }
   /* --- succès --- */
   .ach { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 10px; }
   .ach div { padding: 10px 14px; border-left: 4px solid #f5d56a; background: rgba(201,180,88,.07); }
@@ -194,6 +204,8 @@
     <div class="card"><h3>Se cacher, ruser</h3><p>Casiers, lits, bureaux. Lance une canette pour les attirer ailleurs. L'eau d'amande te rend silencieux.</p></div>
     <div class="card"><h3>19 secrets, 23 succès</h3><p>Un nounours géant, une toute petite porte, un masque qui te transforme en entité, un ballon qui t'envoie au plafond… À toi de tout trouver.</p></div>
     <div class="card"><h3>Un tutoriel</h3><p>Ta première partie commence par un tutoriel guidé : regarder, courir, se cacher, lancer une canette. Ensuite, les entités se réveillent.</p></div>
+    <div class="card"><h3>Le Mannequin</h3><p>Il ne bouge que quand personne ne le regarde. Ne le quitte pas des yeux… et ne cligne pas.</p></div>
+    <div class="card"><h3>Défi du jour</h3><p>Chaque jour, la même carte pour tout le monde, en difficulté Difficile. Bats ton record.</p></div>
     <div class="card"><h3>Des frayeurs</h3><p>Des silhouettes qui traversent le couloir, des regards dans le noir, des coupures de courant. Elles ne te tuent pas… celles-là.</p></div>
     <div class="card"><h3>Ta mission</h3><p>Trouve les 4 fusibles, installe-les dans le tableau électrique, puis trouve la vraie porte. Les panneaux SORTIE sont des pièges.</p></div>
   </div>
@@ -227,11 +239,34 @@
 
 <section id="coop">
   <h2>JOUER À PLUSIEURS</h2>
-  <ol class="steps">
-    <li><div><b>Un joueur crée le salon</b><span>Menu → Multijoueur → Créer un salon. Un CODE DU SALON s'affiche (ex. BDAL-SAJW).</span></div></li>
-    <li><div><b>Les autres rejoignent</b><span>Même maison / même Wi-Fi : le salon apparaît tout seul dans la liste. À distance : tape le code.</span></div></li>
-    <li><div><b>Le code ne marche pas ?</b><span>La box de l'hôte bloque peut-être. Installez tous Radmin VPN (gratuit), rejoignez le même réseau, et tapez l'IP Radmin de l'hôte (26.x.x.x).</span></div></li>
-  </ol>
+  <div class="coopflow">
+    <div class="cstep">
+      <svg viewBox="0 0 64 64"><rect x="8" y="14" width="48" height="32" rx="3"/><path d="M24 52h16M32 46v6"/><path d="M26 30h12M32 24v12"/></svg>
+      <b>1. Un joueur crée le salon</b>
+      <span>Menu → Multijoueur → Créer un salon. Un <em>code</em> s'affiche, par ex. <kbd>BDAL-SAJW</kbd>.</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="cstep">
+      <svg viewBox="0 0 64 64"><circle cx="22" cy="24" r="8"/><circle cx="44" cy="24" r="8"/><path d="M8 52c2-10 8-14 14-14s12 4 14 14M30 52c2-10 8-14 14-14s12 4 14 14"/></svg>
+      <b>2. Les autres rejoignent</b>
+      <span>Même Wi-Fi : le salon apparaît tout seul. À distance : tape le code. Jusqu'à 4 joueurs.</span>
+    </div>
+    <div class="arrow">›</div>
+    <div class="cstep">
+      <svg viewBox="0 0 64 64"><path d="M14 50V22l18-10 18 10v28"/><rect x="26" y="34" width="12" height="16"/></svg>
+      <b>3. Sortez ensemble</b>
+      <span>Les fusibles sont communs à l'équipe. La partie finit quand plus personne ne joue.</span>
+    </div>
+  </div>
+  <div class="grid coopgrid">
+    <div class="card"><h3>Talkie-walkie</h3><p>Maintiens <kbd>V</kbd> pour parler au micro. On ne t'entend que de près : éloigne-toi et tu es seul.</p></div>
+    <div class="card"><h3>Relever un ami</h3><p>Attrapé ? Tu restes <b>à terre</b> 30 secondes. Un coéquipier maintient <kbd>E</kbd> près de toi pour te relever.</p></div>
+    <div class="card"><h3>« Ici ! »</h3><p>Vise un endroit et appuie sur <kbd>B</kbd> : un repère apparaît pour toute l'équipe, sur place et sur la carte.</p></div>
+  </div>
+  <div class="note">
+    <b>Le code ne marche pas ?</b> La box de l'hôte bloque peut-être. Installez tous <b>Radmin VPN</b> (gratuit), rejoignez le même réseau,
+    et tapez l'IP Radmin de l'hôte (26.x.x.x). Au premier salon, autorise aussi le jeu dans le pare-feu Windows.
+  </div>
 </section>
 
 <section id="touches">
@@ -240,6 +275,7 @@
     <span><kbd>ZQSD</kbd> se déplacer</span><span><kbd>Maj</kbd> courir</span><span><kbd>Espace</kbd> sauter</span>
     <span><kbd>C</kbd> s'accroupir</span><span><kbd>E</kbd> interagir / se cacher</span><span><kbd>F</kbd> lampe</span>
     <span><kbd>G</kbd> lancer une canette</span><span><kbd>M</kbd> carte</span><span><kbd>Échap</kbd> pause</span>
+    <span><kbd>V</kbd> parler (coop)</span><span><kbd>B</kbd> signaler un endroit (coop)</span>
   </div>
 </section>
 
@@ -281,6 +317,7 @@
   BACKROOMS — jeu indépendant fait avec Godot.<br>
   Modèles 3D : <a href="https://kenney.nl">Kenney</a>, <a href="https://quaternius.com">Quaternius</a>, <a href="https://polyhaven.com">Poly Haven</a> (CC0) · « Blind Stalker » par <a href="https://vinish.dev/free-3d-models/">vinish.dev</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).<br>
   Police : <a href="https://fonts.google.com/specimen/Londrina+Solid">Londrina Solid</a> (OFL).<br>
+  Sons : <a href="https://freesound.org">freesound.org</a> — xiko, johnmode, tommasomotteran, fosdork, chungus43a, blackakay, phtrkim, CAT-FOX_ALEX, leonelmail.<br>
   Les Backrooms sont une légende d'Internet collaborative ; ce jeu n'est affilié à aucune œuvre officielle.
 </footer>
 
