@@ -1,10 +1,15 @@
 {
-  "version": "1.3.0",
-  "url": "https://github.com/lllexio12345-arch/backrooms/releases/download/v4/BACKROOMS.zip",
-  "exe": "Backrooms - LEVEL 0 v7.exe",
-  "size": 106602647,
-  "sha256": "27d5411e7c14199f7c7beae68b9634bf729bf219a3fc7b35a787fa6721f66232",
+  "version": "1.4.0",
+  "url": "https://github.com/lllexio12345-arch/backrooms/releases/download/v5/BACKROOMS.zip",
+  "exe": "Backrooms - LEVEL 0 v8.exe",
+  "size": 108062027,
+  "sha256": "dfd0d3f41056b4345235a8eaa88c9fdaaa9c2f15b41d4a986b14b54eaa59190a",
   "news": [
+    {
+      "title": "Version 1.4 — Le centre commercial",
+      "date": "décembre 2026",
+      "text": "Nouvelle carte en forme de bâtiment, couloirs plus larges, pièges (pièges à loup, fils tendus), inventaire (I) et eau d'amande à boire (H), annonces au haut-parleur, plus de cris et de jumpscares... et parfois tu meurs. Ou pas. 5 niveaux de graphismes contre les lags. Coop : salon 3D avec skins et bouton PRÊT."
+    },
     {
       "title": "Version 1.3 — Le Mannequin",
       "date": "décembre 2026",
