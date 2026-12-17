@@ -1,10 +1,15 @@
 {
-  "version": "1.4.0",
-  "url": "https://github.com/lllexio12345-arch/backrooms/releases/download/v5/BACKROOMS.zip",
-  "exe": "Backrooms - LEVEL 0 v8.exe",
-  "size": 108062027,
-  "sha256": "dfd0d3f41056b4345235a8eaa88c9fdaaa9c2f15b41d4a986b14b54eaa59190a",
+  "version": "1.5.0",
+  "url": "https://github.com/lllexio12345-arch/backrooms/releases/download/v6/BACKROOMS.zip",
+  "exe": "Backrooms - LEVEL 0 v9.exe",
+  "size": 108137706,
+  "sha256": "5440a796989d26420d0cd12e7112d8d8fc41cff082d97f5d15332dc0eea78e0b",
   "news": [
+    {
+      "title": "Version 1.5 — Le Gardien",
+      "date": "décembre 2026",
+      "text": "Cinématique d'introduction, salon jusqu'à 8 joueurs avec départ automatique quand tout le monde est PRÊT, skins et accessoires à débloquer. Nouveaux objets (appareil photo, boussole, chocolat, bouteilles, talkies, pages de journal), nouvelles entités (le Hurleur, le Gardien, un faux coéquipier) et événements (Code Rouge, rideaux métalliques, inondation, la Nuée). Menus corrigés pour toutes les résolutions."
+    },
     {
       "title": "Version 1.4 — Le centre commercial",
       "date": "décembre 2026",
